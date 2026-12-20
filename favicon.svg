@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="g" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#9ff6ff"/><stop offset=".45" stop-color="#00e5ff"/><stop offset="1" stop-color="#2a6bff"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="#04060c"/><circle cx="32" cy="32" r="18" fill="url(#g)"/><ellipse cx="32" cy="32" rx="27" ry="9" fill="none" stroke="#7a3cff" stroke-width="2.5" transform="rotate(-24 32 32)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NeonAiStudio">
+  <defs>
+    <radialGradient id="obs" cx="36%" cy="26%" r="82%">
+      <stop offset="0" stop-color="#1E1E22"/>
+      <stop offset=".5" stop-color="#0B0B0D"/>
+      <stop offset="1" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#F1DDA6"/>
+      <stop offset=".45" stop-color="#D8B878"/>
+      <stop offset="1" stop-color="#A88442"/>
+    </linearGradient>
+    <linearGradient id="goldD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9A866"/>
+      <stop offset="1" stop-color="#8E6C33"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9CE93"/>
+      <stop offset=".5" stop-color="#D8B878"/>
+      <stop offset="1" stop-color="#A88442"/>
+    </linearGradient>
+  </defs>
+  <rect class="bg" width="64" height="64" rx="14" fill="url(#obs)"/>
+  <rect x="3.2" y="3.2" width="57.6" height="57.6" rx="11.2" fill="none" stroke="url(#ring)" stroke-width="1.9"/>
+  <path fill="url(#gold)" d="M16.6 46.5V17.5H23.4L39.4 36.6V17.5H43.2V46.5H36.4L20.4 27.4V46.5Z"/>
+  <path fill="url(#goldD)" d="M43.2 17.5H46.8V46.5H43.2Z"/>
+  <path fill="#F3E2B4" d="M50.4 9.4 51.7 12.9 55.2 14.2 51.7 15.5 50.4 19 49.1 15.5 45.6 14.2 49.1 12.9Z"/>
+</svg>

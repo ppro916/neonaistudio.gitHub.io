@@ -1,15 +1,15 @@
 {
-  "name": "Neon AI Studio × AI Nexus",
-  "short_name": "Neon AI Studio",
-  "description": "AI video ads, websites, apps, branding, hosting and SEO – Ideas into Impact.",
+  "name": "NeonAiStudio",
+  "short_name": "NeonAiStudio",
+  "description": "AI-first studio for AI video ads, AI-powered websites & mobile apps, custom AI software & automation, 3D & branding.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#04060C",
-  "theme_color": "#04060C",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
   ]
 }
