@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#04060C">
+<meta name="theme-color" content="#0A0A0C">
 <meta name="color-scheme" content="dark">
 <title>About Us – AI Video for Dubai, UAE, Kuwait &amp; Worldwide | Neon AI Studio × AI Nexus</title>
 <meta name="description" content="About Neon AI Studio × AI Nexus. AI video generation Dubai, AI video ads UAE, Kuwait, Luxembourg, USA, Africa &amp; Russia. Remote delivery via WhatsApp/email. +91 9226520552.">
@@ -32,9 +32,6 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/orbitron.woff2" crossorigin>
-<link rel="stylesheet" href="../cosmic/cosmic.css">
-<link rel="stylesheet" href="../cosmic/sub.css">
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 <script src="../cosmic/analytics.js" defer></script>
 
@@ -75,25 +72,35 @@
   gtag('config', 'AW-18484453753');
 </script>
 <script src="/cosmic/ads-conversions.js" defer></script>
+<link rel="preload" as="font" type="font/woff" href="/assets/fonts/cormorant-garamond.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/luxury.css">
 <link rel="stylesheet" href="/cosmic/ads-ui.css">
 </head>
 <body>
-<a href="#main" class="skip">Skip to content</a>
-<div class="sky" aria-hidden="true"></div>
-<canvas id="cosmos" aria-hidden="true" tabindex="-1"></canvas>
-<div class="grain" aria-hidden="true"></div>
-<header class="nav" id="navWrap">
-  <nav class="nav-in" aria-label="Main">
-    <a href="../" class="logo" aria-label="Neon AI Studio × AI Nexus – home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".55" stop-color="#7A3CFF"/><stop offset="1" stop-color="#FF3DB8"/></linearGradient></defs><rect x="6" y="6" width="28" height="28" rx="3" fill="none" stroke="url(#lg)" stroke-width="2"/><rect x="13" y="13" width="14" height="14" rx="2" fill="none" stroke="url(#lg)" stroke-width="2"/><path d="M6 6 13 13M34 6 27 13M6 34 13 27M34 34 27 27" stroke="url(#lg)" stroke-width="2"/></svg><span class="logo-text">NEON <span class="x">×</span> AI NEXUS</span></a>
-    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
-    <ul class="menu" id="menu"><li><a href="../">Home</a></li><li><a href="../services.html">Services</a></li><li><a href="../#plans">Video Plans</a></li><li><a href="../#hosting">Hosting</a></li><li><a href="../#security">Security</a></li><li><a href="../about/" aria-current="page">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../#quote">Get a Quote</a></li><li><a href="tel:+919226520552" class="nav-call"><span class="mono">9226520552</span></a></li></ul>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5a.6.6 0 0 0 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></symbol>
+<symbol id="i-ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></symbol>
+</svg>
+<header class="site-header">
+ <div class="wrap nav">
+  <a class="brand" href="/" aria-label="Neon AI Studio home"><span class="mono" aria-hidden="true">N</span><span class="brandname">NEON AI <span>STUDIO</span></span></a>
+  <nav class="links" aria-label="Primary"><a href="/">Home</a><a href="/#services">Services</a><a href="/ai-video-ads/">AI Video Ads</a><a href="/web-app-development/">Web &amp; Apps</a><a href="/branding-3d-software/">Branding &amp; 3D</a><a href="/faq/">FAQ</a><a href="/#contact">Contact</a></nav>
+  <a class="navcta" href="/#contact">Start a Project</a>
+  <details class="menu"><summary aria-label="Open menu">Menu</summary><nav aria-label="Mobile"><a href="/">Home</a><a href="/#services">Services</a><a href="/ai-video-ads/">AI Video Ads</a><a href="/web-app-development/">Web &amp; Apps</a><a href="/branding-3d-software/">Branding &amp; 3D</a><a href="/faq/">FAQ</a><a href="/#contact">Contact</a></nav></details>
+ </div>
 </header>
 <main class="sp" id="main"><div class="wrap">
 <p class="bc"><a href="../">Home</a> › About</p>
 <h1>About Neon AI Studio × AI Nexus</h1>
 
-<p class="lead">Neon AI Studio × AI Nexus is a creative and tech studio serving clients worldwide. We blend cinematic storytelling, design and AI tools to turn your ideas into content that gets noticed — from a shop's grand-opening banner to a full promotional video and website.</p>
+
+<div class="lx-contact" aria-label="WhatsApp and call">
+ <span class="cb-label">WhatsApp / Call</span>
+ <div class="cb-num"><span class="n">+91 92265 20552</span><span class="cb-act"><a class="chip" href="https://wa.me/919226520552" aria-label="WhatsApp +91 92265 20552"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="chip" href="tel:+919226520552" aria-label="Call +91 92265 20552"><svg aria-hidden="true"><use href="#i-ph"/></svg>Call</a></span></div>
+ <div class="cb-num"><span class="n">+91 70388 21854</span><span class="cb-act"><a class="chip" href="https://wa.me/917038821854" aria-label="WhatsApp +91 70388 21854"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="chip" href="tel:+917038821854" aria-label="Call +91 70388 21854"><svg aria-hidden="true"><use href="#i-ph"/></svg>Call</a></span></div>
+</div><p class="lead">Neon AI Studio × AI Nexus is a creative and tech studio serving clients worldwide. We blend cinematic storytelling, design and AI tools to turn your ideas into content that gets noticed — from a shop's grand-opening banner to a full promotional video and website.</p>
 <p>From small businesses to big brands — your idea, our creativity. Let's make something amazing together.</p>
 <p>We work with clients worldwide: priority markets include <strong>Dubai &amp; the UAE</strong>, <strong>Luxembourg</strong> and <strong>Kuwait</strong>, then the <strong>USA</strong>, <strong>Africa</strong> and <strong>Russia</strong> — as well as Maharashtra and India. Everything is delivered remotely over WhatsApp, email and phone, with English-first communication, timezone-friendly handoffs, transparent quotes, and fast turnaround (typically 24–48 hours for short video work).</p>
 
@@ -141,40 +148,12 @@
   <div class="pc"><h3>STANDARD</h3><p class="amt">599 <small>/ video</small></p><p>Up to 30 / 32 sec — Instagram reels, WhatsApp status and short ads.</p></div>
   <div class="pc"><h3>PREMIUM</h3><p class="amt">1019 <small>/ video</small></p><p>Up to 60 / 65 sec — more scenes for YouTube and Facebook campaigns.</p></div>
 </div>
-<p>Hosting and HTTPS plans are listed on the <a href="../#hosting" style="color:var(--cyan)">homepage</a>. Longer films and bulk packs are quoted on WhatsApp.</p>
+<p>Hosting and HTTPS plans are listed on the <a href="../#hosting" style="color:var(--gold)">homepage</a>. Longer films and bulk packs are quoted on WhatsApp.</p>
 
 <div class="cta">
   <a class="btn btn-p" href="https://wa.me/919226520552?text=Hi%20Neon%20AI%20Studio%20%C3%97%20AI%20Nexus!%20I'd%20like%20a%20quote." target="_blank" rel="noopener">Get a quote on WhatsApp</a>
   <a class="btn btn-o" href="../">Back to home</a>
 </div>
 <p class="all" style="font-size:var(--fs-sm)">All services: <a href="../ai-video-generation/">AI Video Generation</a> · <a href="../ai-video-ads/">AI Video Ads &amp; Reels</a> · <a href="../cinematic-video/">Cinematic Video Creation</a> · <a href="../wedding-invitation-videos/">Wedding Invitation Videos</a> · <a href="../graphics-designing/">Graphics Designing</a> · <a href="../logo-design/">Logo Design &amp; Brand Identity</a> · <a href="../banner-design/">Banner Designing</a> · <a href="../ai-product-photography/">AI Product Photography</a> · <a href="../web-development/">Web Development</a> · <a href="../app-development/">App &amp; Custom Software Development</a> · <a href="../3d-modeling/">3D Modeling</a> · <a href="../real-estate-walkthrough/">Real-Estate Walkthrough Videos</a> · <a href="../call-automation/">Promotional Call Automation</a> · <a href="../whatsapp-chatbot/">WhatsApp Automation &amp; AI Chatbot</a></p>
-</div></main>
-<footer class="site-foot">
-  <div class="wrap">
-    <p class="brand">NEON AI STUDIO × AI NEXUS</p>
-    <p>Ideas into Impact · Your Creative Partner · Serving clients worldwide</p>
-    <nav class="fcols" aria-label="Footer">
-      <div><p class="fh">Studio</p><ul>
-        <li><a href="../">Home</a></li><li><a href="../about/">About</a></li><li><a href="../faq/">FAQ</a></li>
-        <li><a href="../services.html">All services</a></li><li><a href="../privacy.html">Privacy policy</a></li></ul></div>
-      <div><p class="fh">Plans</p><ul>
-        <li><a href="../#plans">Video plans</a></li><li><a href="../#hosting">Hosting plans</a></li>
-        <li><a href="../#security">Secured System (HTTPS)</a></li><li><a href="../#quote">Get a quote</a></li></ul></div>
-      <div class="fsvc"><p class="fh">Services</p><ul><li><a href="../ai-video-generation/">AI Video Generation</a></li><li><a href="../ai-video-ads/">AI Video Ads &amp; Reels</a></li><li><a href="../cinematic-video/">Cinematic Video Creation</a></li><li><a href="../wedding-invitation-videos/">Wedding Invitation Videos</a></li><li><a href="../graphics-designing/">Graphics Designing</a></li><li><a href="../logo-design/">Logo Design &amp; Brand Identity</a></li><li><a href="../banner-design/">Banner Designing</a></li><li><a href="../ai-product-photography/">AI Product Photography</a></li><li><a href="../web-development/">Web Development</a></li><li><a href="../app-development/">App &amp; Custom Software</a></li><li><a href="../3d-modeling/">3D Modeling</a></li><li><a href="../real-estate-walkthrough/">Real-Estate Walkthrough Videos</a></li><li><a href="../call-automation/">Promotional Call Automation</a></li><li><a href="../whatsapp-chatbot/">WhatsApp Automation &amp; AI Chatbot</a></li></ul></div>
-      <div><p class="fh">Contact</p><ul>
-        <li><a href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp +91 9226520552</a></li>
-        <li><a href="tel:+919226520552">Call +91 9226520552</a></li>
-        <li><a href="mailto:ai.nexus4405@gmail.com">Email us</a></li>
-        <li><a href="https://instagram.com/ai.nexus07" target="_blank" rel="noopener">Instagram @ai.nexus07</a></li><li><a href="https://www.youtube.com/@ainexus-07A.P" target="_blank" rel="noopener">YouTube @ainexus-07A.P</a></li></ul></div>
-    </nav>
-    <p class="legal">© <span class="yr">2026</span> Neon AI Studio × AI Nexus · <a href="../privacy.html">Privacy policy</a> · <a href="../terms.html">Terms</a> · <a href="../sitemap.xml">Sitemap</a></p>
-  </div>
-</footer>
-<script type="module" src="../cosmic/site.js"></script>
-
-<div class="sticky-cta" role="navigation" aria-label="Quick contact">
-  <a class="btn btn-p" href="https://wa.me/919226520552" target="_blank" rel="noopener">WhatsApp</a>
-  <a class="btn btn-o" href="tel:+919226520552">Call 92265 20552</a>
-</div>
-</body>
-</html>
+</div<p class="lx-hubs">Explore: <a href="/">Homepage</a> &middot; <a href="/ai-video-ads/">AI Video &amp; Ads</a> &middot; <a href="/web-app-development/">AI-Powered Websites &amp; Mobile Apps</a> &middot; <a href="/software-development/">Custom AI Software &amp; Automation</a> &middot; <a href="/branding-3d-software/">3D &amp; Branding</a> &middot; <a href="/services.html">All services</a> &middot; <a href="/about/">About</a> &middot; <a href="/faq/">FAQ</a></p>
+>
