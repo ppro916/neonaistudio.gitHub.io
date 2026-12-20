@@ -64,6 +64,9 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
+User-agent: Yandex
+Allow: /
+
 User-agent: cohere-ai
 Allow: /
 

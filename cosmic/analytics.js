@@ -45,7 +45,7 @@
   function banner() {
     var b = document.createElement("div");
     b.className = "consent"; b.setAttribute("role", "region"); b.setAttribute("aria-label", "Cookie choice");
-    b.innerHTML = '<p>We use Google Analytics cookies to see which pages help visitors. No ads, no selling of data. ' +
+    b.innerHTML = '<p>Optional analytics cookies help us improve the site. ' +
       '<a href="' + (document.querySelector('a[href$="privacy.html"]') || { getAttribute: function () { return "privacy.html"; } }).getAttribute("href") + '">Privacy policy</a></p>' +
       '<div><button type="button" class="btn btn-o" data-c="denied">Decline</button><button type="button" class="btn btn-p" data-c="granted"><span>Allow</span></button></div>';
     b.addEventListener("click", function (e) {
@@ -55,7 +55,7 @@
       gtag("consent", "update", { analytics_storage: v });
       b.remove();
     });
-    document.body.appendChild(b);
+    document.body.insertBefore(b, document.body.firstChild);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", banner); else banner();
 })();

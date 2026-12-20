@@ -1,0 +1,40 @@
+/* Older utility pages (noindex) restyled to Obsidian & Champagne Gold */
+body{background:#0A0A0C!important;color:#CFC9BC!important;font-family:"Inter",system-ui,sans-serif!important}
+body.legacy-login,body:has(.box){background:#0A0A0C!important}
+.legacy-bar{background:#0E0E11!important;border-bottom:1px solid rgba(214,179,106,.25)!important;color:#9C968A!important;font-family:"Inter",system-ui,sans-serif!important}
+.legacy-bar a,footer a{color:#D6B36A!important}
+.glass-nav{background:rgba(10,10,12,.9)!important;border-bottom:1px solid rgba(214,179,106,.18)!important}
+.logo{background:none!important;-webkit-background-clip:initial!important;color:#F3EEE3!important;font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:500!important;letter-spacing:.06em}
+.nav-menu a{color:#B9B3A6!important}
+.nav-menu a:hover{color:#D6B36A!important;text-shadow:none!important}
+.menu-toggle{color:#D6B36A!important}
+.nav-menu{background:#0E0E11!important}
+h1,h2,h3,.header h1{font-family:"Cormorant Garamond",Georgia,serif!important;font-weight:500!important}
+.header h1{background:none!important;-webkit-background-clip:initial!important;color:#F3EEE3!important;text-shadow:none!important}
+.highlight,.section h2,.project-card h4,.card h3,.icon,.why h2{color:#D6B36A!important;text-shadow:none!important}
+.card,.project-card,.plan-card,.chat-container,.box{background:#0E0E11!important;border:1px solid rgba(214,179,106,.22)!important;border-radius:0!important;box-shadow:none!important}
+.card:hover,.project-card:hover,.plan-card:hover{box-shadow:none!important;border-color:#D6B36A!important;transform:none!important}
+.badge,.btn,.btn-plan,button:not(.consent button){background:#D6B36A!important;color:#0A0A0C!important;border-radius:0!important;letter-spacing:.06em}
+.btn:hover,.btn-plan:hover{background:#E6C98A!important}
+.package-price{color:#F3EEE3!important;font-family:"Cormorant Garamond",Georgia,serif!important}
+.mix-item{background:#141417!important;border-radius:0!important}
+.user{background:#D6B36A!important;color:#0A0A0C!important}
+.bot{border-color:rgba(214,179,106,.4)!important;background:#141417!important}
+input{border-color:rgba(214,179,106,.4)!important;background:#141417!important;border-radius:0!important}
+.project-card [role="img"]{background:radial-gradient(circle at 30% 30%,rgba(214,179,106,.35),transparent 55%),radial-gradient(circle at 75% 70%,rgba(230,201,138,.18),transparent 50%),#0E0E11!important}
+footer{color:#9C968A!important;border-top:1px solid rgba(214,179,106,.18)!important}
+.lx-legacy-contact{max-width:900px;margin:30px auto;padding:0 20px;text-align:center;font-family:"Inter",system-ui,sans-serif;font-size:14.5px;color:#CFC9BC;line-height:2}
+.lx-legacy-contact a{color:#D6B36A;text-decoration:none;margin:0 4px}
+.lx-legacy-contact .lbl{display:block;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:#D6B36A}
+
+/* login page: body is a flex row; make the consent strip and legacy bar span the full width */
+body:has(> .box){flex-direction:column;height:auto!important;min-height:100vh}
+body:has(> .box) > .box{margin:auto}
+body:has(> .box) > .legacy-bar,body:has(> .box) > .consent,body:has(> .box) > footer{width:100%}
+.consent button{background:transparent!important;border-radius:999px!important}
+.consent button[data-c="granted"]{background:#D6B36A!important}
+.badge{display:block;text-align:center}
+.consent button[data-c="denied"]{background:transparent!important;border:1px solid rgba(236,231,220,.28)!important;color:#ECE7DC!important}
+.consent button[data-c="granted"]{color:#0A0A0C!important}
+@media (max-width:699px){.sticky-cta.lx-legacy-sticky{background:rgba(10,10,12,.96)!important;box-shadow:0 -1px 0 rgba(214,179,106,.32)!important}
+.sticky-cta.lx-legacy-sticky a{border-radius:0!important;background:#D6B36A!important;color:#0A0A0C!important}}
