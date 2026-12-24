@@ -10,7 +10,7 @@
   "use strict";
 
   /* ====== CONFIG: paste the Apps Script Web App URL (ends with /exec) here ====== */
-  var PORTFOLIO_API_URL = "";
+  var PORTFOLIO_API_URL = "https://script.google.com/macros/s/AKfycbwcIOovel6VhpVwkEhwfcyhGqmeZLvQQb5HvlJ2dhZjx8qG3gXynUf4nuQpC0WWOMvu/exec";
   /* ========================================================================== */
 
   var STORE_KEY = "neonai_drive_portfolio_v1";
